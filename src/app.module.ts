@@ -1,5 +1,6 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { CategoriaModule } from './categoria/categoria.module';
 
 @Module({
   imports: [
@@ -12,7 +13,9 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       database: 'db_backend_farmacia',
       autoLoadEntities: true,
       synchronize: true, // Cria as tabelas automaticamente (usar só em desenvolvimento)
+      logging: true,
     }),
+    CategoriaModule,
   ],
 })
 export class AppModule {}
