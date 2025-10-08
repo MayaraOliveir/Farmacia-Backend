@@ -37,13 +37,11 @@ export class CategoriaController {
   @Post()
   @HttpCode(HttpStatus.CREATED)
   create(@Body() categoria: Categoria) {
-    // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
     return this.categoriaService.create(categoria);
   }
 
   @Put()
   update(@Body() categoria: Categoria) {
-    // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
     return this.categoriaService.update(categoria);
   }
 
